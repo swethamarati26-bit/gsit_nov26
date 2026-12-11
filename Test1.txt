@@ -1,5 +1,5 @@
 I am Master
-I am Payment
-I am login out
+I am Payments
+I am login
 
 
